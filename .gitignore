@@ -1,0 +1,14 @@
+# Compiled server binary (auto-compiled by start.ps1)
+SwachhServer.exe
+*.exe
+
+# Runtime database & user-uploaded photos
+data/swachh_db.json
+data/*.tmp
+data/uploads/*
+!data/uploads/.gitkeep
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
